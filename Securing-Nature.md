@@ -7,4 +7,4 @@ Need to implement 2FA on any internet facing application.
 
 
 To Do:
-- [] Step 1
+- [ ] Step 1
